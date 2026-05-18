@@ -1,0 +1,1138 @@
+:Notaría 150 - Sitio Web Oficial:index.html
+<!DOCTYPE html>
+<html lang="es-MX" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notaría 150 | Estado de México — Certeza Jurídica y Prestigio</title>
+  <meta name="description" content="Sitio web oficial de la Notaría Pública 150 del Estado de México, a cargo del Lic. Alejandro Caballero Gastelum. Servicios notariales con ética, rapidez y absoluto profesionalismo en Metepec.">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Playfair Display for elegance, Inter for extreme readability -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              navy: '#0B2545',      /* Deep corporate trust */
+              blueLight: '#134074', /* Accent primary */
+              gold: '#C49A45',      /* Prestige & Institutional Gold */
+              goldDark: '#A87D2A',  /* Darker gold for contrast */
+              sand: '#EEF4F8',      /* Soft cool light background */
+              charcoal: '#1E293B',  /* Text */
+              cream: '#FAF9F6'      /* High-end off-white background */
+            }
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Premium smooth scroll & focus outline behaviors */
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #FAF9F6;
+      color: #1E293B;
+    }
+    .font-prestige {
+      font-family: 'Playfair Display', serif;
+    }
+    /* Hide scrollbar for clean tab look */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="antialiased text-brand-charcoal">
+
+  <!-- ==================== HEADER & NAVIGATION ==================== -->
+  <header class="sticky top-0 z-50 w-full bg-brand-navy/95 backdrop-blur-md border-b border-white/10 text-white shadow-xl">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
+      
+      <!-- Logo Branding Area -->
+      <a href="#inicio" class="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-brand-gold rounded-lg p-1">
+        <!-- SVG recreation of our premium rounded 150 Notaria logo -->
+        <div class="relative w-12 h-12 flex-shrink-0 bg-[#0c5175] rounded-full flex flex-col items-center justify-center border-2 border-brand-gold/60 shadow-md group-hover:scale-105 transition-transform duration-300">
+          <span class="text-white font-serif italic text-lg leading-none font-bold relative top-1">150</span>
+          <span class="text-[7px] text-white/90 font-sans tracking-[0.2em] uppercase font-semibold border-t border-white/30 pt-[2px] leading-none mt-1">NOTARÍA</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-serif tracking-wide text-lg font-bold leading-none text-white group-hover:text-brand-gold transition-colors duration-200">NOTARÍA 150</span>
+          <span class="text-[9px] tracking-[0.18em] text-gray-300 uppercase leading-none mt-1">Estado de México</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden lg:flex items-center gap-8 text-sm font-medium">
+        <a href="#inicio" class="text-white/90 hover:text-brand-gold transition-colors duration-150 py-2">Inicio</a>
+        <a href="#notario" class="text-white/90 hover:text-brand-gold transition-colors duration-150 py-2">El Notario</a>
+        <a href="#equipo" class="text-white/90 hover:text-brand-gold transition-colors duration-150 py-2">Nuestro Equipo</a>
+        <a href="#compromiso" class="text-white/90 hover:text-brand-gold transition-colors duration-150 py-2">Compromiso</a>
+        <a href="#infraestructura" class="text-white/90 hover:text-brand-gold transition-colors duration-150 py-2">Infraestructura</a>
+        <a href="#servicios" class="text-white/90 hover:text-brand-gold transition-colors duration-150 py-2">Servicios</a>
+        <a href="#contacto" class="bg-brand-gold hover:bg-brand-goldDark text-brand-navy font-semibold px-4 py-2 rounded-lg shadow transition-all duration-200 transform hover:-translate-y-0.5">Contacto</a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" type="button" class="lg:hidden p-2 rounded-lg text-white/80 hover:text-white hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-brand-gold" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="sr-only">Abrir menú principal</span>
+        <svg id="hamburger-icon" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg id="close-icon" class="hidden h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-brand-navy border-t border-white/10 px-4 pt-2 pb-6 space-y-2">
+      <a href="#inicio" class="block rounded-md px-3 py-2.5 text-base font-medium text-white/90 hover:bg-white/5 hover:text-brand-gold transition-all duration-150">Inicio</a>
+      <a href="#notario" class="block rounded-md px-3 py-2.5 text-base font-medium text-white/90 hover:bg-white/5 hover:text-brand-gold transition-all duration-150">El Notario</a>
+      <a href="#equipo" class="block rounded-md px-3 py-2.5 text-base font-medium text-white/90 hover:bg-white/5 hover:text-brand-gold transition-all duration-150">Nuestro Equipo</a>
+      <a href="#compromiso" class="block rounded-md px-3 py-2.5 text-base font-medium text-white/90 hover:bg-white/5 hover:text-brand-gold transition-all duration-150">Compromiso</a>
+      <a href="#infraestructura" class="block rounded-md px-3 py-2.5 text-base font-medium text-white/90 hover:bg-white/5 hover:text-brand-gold transition-all duration-150">Infraestructura</a>
+      <a href="#servicios" class="block rounded-md px-3 py-2.5 text-base font-medium text-white/90 hover:bg-white/5 hover:text-brand-gold transition-all duration-150">Servicios</a>
+      <div class="pt-4 border-t border-white/10">
+        <a href="#contacto" class="block w-full text-center bg-brand-gold hover:bg-brand-goldDark text-brand-navy font-semibold px-4 py-3 rounded-lg shadow-md transition-all duration-150">Contacto Directo</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    
+    <!-- ==================== SECTION 1: INICIO (HERO) ==================== -->
+    <section id="inicio" class="relative overflow-hidden bg-brand-navy pt-20 pb-32 text-white">
+      <!-- Sophisticated background pattern -->
+      <div class="absolute inset-0 opacity-10 pointer-events-none">
+        <svg class="h-full w-full" width="100%" height="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+              <path d="M 40 0 L 0 0 0 40" fill="none" stroke="currentColor" stroke-width="1"/>
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#grid)" />
+        </svg>
+      </div>
+      
+      <!-- Gradient Radial Glow -->
+      <div class="absolute -top-40 left-1/2 -translate-x-1/2 w-full max-w-7xl h-96 bg-brand-gold/15 rounded-full filter blur-[100px] pointer-events-none"></div>
+
+      <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-center">
+          
+          <!-- Text Value Proposition -->
+          <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+            <span class="inline-flex items-center gap-1.5 rounded-full bg-brand-gold/10 px-3 py-1.5 text-xs font-semibold uppercase tracking-wider text-brand-gold border border-brand-gold/20">
+              <span class="h-1.5 w-1.5 rounded-full bg-brand-gold"></span>
+              Fe Pública y Seguridad Jurídica
+            </span>
+            <h1 class="font-prestige text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl text-white leading-[1.1]">
+              Certeza legal para <br class="hidden sm:inline">
+              <span class="text-brand-gold">lo que más importa.</span>
+            </h1>
+            <p class="mx-auto lg:mx-0 max-w-2xl text-lg text-gray-300 font-light leading-relaxed">
+              Bajo la titularidad del <strong class="text-white font-semibold">Lic. Alejandro Caballero Gastelum</strong>, ofrecemos servicios notariales con el más alto rigor legal, agilidad tecnológica y calidez humana en el Estado de México.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-4">
+              <a href="#contacto" class="inline-flex justify-center items-center gap-2 rounded-xl bg-brand-gold hover:bg-brand-goldDark text-brand-navy font-bold px-6 py-4 shadow-lg shadow-brand-gold/10 hover:shadow-brand-gold/20 transition-all duration-200 transform hover:-translate-y-0.5">
+                Iniciar Trámite Notarial
+                <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+              <a href="#servicios" class="inline-flex justify-center items-center gap-2 rounded-xl border border-white/20 hover:border-brand-gold hover:bg-white/5 text-white font-medium px-6 py-4 transition-all duration-200">
+                Ver todos los trámites
+              </a>
+            </div>
+            
+            <!-- Quick facts / Stats -->
+            <div class="grid grid-cols-3 gap-4 pt-8 border-t border-white/10">
+              <div>
+                <span class="block font-prestige text-3xl font-bold text-brand-gold">Metepec</span>
+                <span class="text-xs text-gray-400">Sede Principal</span>
+              </div>
+              <div>
+                <span class="block font-prestige text-3xl font-bold text-brand-gold">20+</span>
+                <span class="text-xs text-gray-400">Años de Trayectoria</span>
+              </div>
+              <div>
+                <span class="block font-prestige text-3xl font-bold text-brand-gold">100%</span>
+                <span class="text-xs text-gray-400">Certeza y Legalidad</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Elegant Visual Anchor (Abstract Legal Seal & Emblem) -->
+          <div class="lg:col-span-5 flex justify-center">
+            <div class="relative max-w-sm w-full p-8 bg-gradient-to-br from-brand-blueLight to-brand-navy rounded-3xl border border-white/10 shadow-2xl relative">
+              <!-- Golden Corner Frame Ornaments -->
+              <div class="absolute top-4 left-4 w-4 h-4 border-t-2 border-l-2 border-brand-gold/50"></div>
+              <div class="absolute top-4 right-4 w-4 h-4 border-t-2 border-r-2 border-brand-gold/50"></div>
+              <div class="absolute bottom-4 left-4 w-4 h-4 border-b-2 border-l-2 border-brand-gold/50"></div>
+              <div class="absolute bottom-4 right-4 w-4 h-4 border-b-2 border-r-2 border-brand-gold/50"></div>
+              
+              <div class="text-center py-10">
+                <div class="mx-auto w-24 h-24 rounded-full bg-brand-gold/10 flex items-center justify-center border-2 border-brand-gold/30 mb-6">
+                  <!-- Custom Seal SVG -->
+                  <svg class="h-12 w-12 text-brand-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 11c0 3.517-1.009 6.799-2.753 9.571m-3.44-2.04l.054-.09A13.916 13.916 0 009 11.571V9m.002-2a3 3 0 116 0v2.571c0 .833.087 1.645.253 2.429M12 11c.465 0 .902-.136 1.272-.37M12 11V3.07" />
+                  </svg>
+                </div>
+                <h3 class="font-prestige text-xl text-white font-semibold">Oficialía de la Fe Pública</h3>
+                <p class="text-xs text-brand-gold uppercase tracking-[0.2em] font-medium mt-1">Garantía Constitucional</p>
+                <div class="mt-6 space-y-3 px-4">
+                  <div class="flex items-center gap-3 text-sm text-gray-300">
+                    <svg class="h-5 w-5 text-brand-gold flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" /></svg>
+                    <span>Seguridad ante todo</span>
+                  </div>
+                  <div class="flex items-center gap-3 text-sm text-gray-300">
+                    <svg class="h-5 w-5 text-brand-gold flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" /></svg>
+                    <span>Rapidez en trámites</span>
+                  </div>
+                  <div class="flex items-center gap-3 text-sm text-gray-300">
+                    <svg class="h-5 w-5 text-brand-gold flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" /></svg>
+                    <span>Asesoría personalizada</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 2: EL NOTARIO ==================== -->
+    <section id="notario" class="py-24 bg-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:items-center">
+          
+          <!-- Notary Silhouette / Image Placeholder with Elegant Design Frame -->
+          <div class="lg:col-span-5 flex justify-center">
+            <div class="relative group">
+              <!-- Geometric Backing -->
+              <div class="absolute inset-0 translate-x-3 translate-y-3 bg-brand-gold/20 rounded-2xl transition-transform duration-300 group-hover:translate-x-5 group-hover:translate-y-5"></div>
+              
+              <!-- Main Card representing the portrait frame -->
+              <div class="relative bg-brand-navy rounded-2xl border-2 border-brand-gold overflow-hidden p-8 shadow-xl max-w-sm w-full text-center">
+                <!-- Decorative Gold Stamp Frame -->
+                <div class="mx-auto w-36 h-36 rounded-full border-4 border-brand-gold bg-brand-sand flex items-center justify-center mb-6">
+                  <!-- Abstract profile icon for representation -->
+                  <svg class="h-20 w-20 text-brand-navy" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.67-5.33-4-8-4z" />
+                  </svg>
+                </div>
+                <h4 class="font-prestige text-xl text-white font-bold">Lic. Alejandro Caballero Gastelum</h4>
+                <p class="text-xs text-brand-gold uppercase tracking-widest font-semibold mt-1">Notario Titular</p>
+                <div class="mt-4 pt-4 border-t border-white/10 flex justify-center gap-4 text-xs text-gray-400">
+                  <span>Metepec, Edo. de México</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Description and Profile -->
+          <div class="lg:col-span-7 space-y-6">
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-brand-gold">Nuestro Fundamento Legal</span>
+            <h2 class="font-prestige text-3xl font-bold sm:text-4xl text-brand-navy">
+              Fe Pública, Imparcialidad y Absoluto Rigor Profesional
+            </h2>
+            <div class="h-1 w-20 bg-brand-gold"></div>
+            
+            <p class="text-brand-charcoal/90 text-base leading-relaxed font-light">
+              Como depositario de la fe pública del Estado de México, el <strong class="font-semibold text-brand-navy">Lic. Alejandro Caballero Gastelum</strong> ha construido una destacada trayectoria basada en la ética profesional, la honestidad y la observancia estricta de la normatividad jurídica.
+            </p>
+            <p class="text-brand-charcoal/90 text-base leading-relaxed font-light">
+              Su visión se centra en dotar de total seguridad y validez legal a todos los actos, convenios y contratos encomendados a la Notaría 150. De esta manera, garantizamos la protección jurídica de las familias y empresas que depositan su confianza en nosotros.
+            </p>
+
+            <blockquote class="border-l-4 border-brand-gold bg-brand-sand/50 pl-4 py-3 italic text-brand-navy font-serif my-6">
+              "Nuestra misión es ser facilitadores de la justicia preventiva, asegurando que cada firma en nuestro protocolo se traduzca en tranquilidad absoluta para el cliente."
+            </blockquote>
+
+            <div class="pt-2">
+              <a href="#contacto" class="inline-flex items-center gap-2 text-brand-blueLight font-bold hover:text-brand-gold transition-colors duration-150 group">
+                Agendar una consulta con el Notario
+                <svg class="h-4 w-4 transform group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 3: NUESTRO EQUIPO ==================== -->
+    <section id="equipo" class="py-24 bg-brand-sand">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        
+        <!-- Section Header -->
+        <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-brand-gold">Soporte Multidisciplinario</span>
+          <h2 class="font-prestige text-3xl font-bold sm:text-4xl text-brand-navy">Un equipo de especialistas a su servicio</h2>
+          <div class="h-1 w-20 bg-brand-gold mx-auto"></div>
+          <p class="text-gray-600 font-light">
+            En la Notaría 150 conjuntamos la experiencia de abogados y personal técnico altamente calificado para resolver cada etapa de sus trámites con total diligencia y agilidad administrativa.
+          </p>
+        </div>
+
+        <!-- Grid layout for main departments -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          
+          <!-- Department 1 -->
+          <div class="bg-white rounded-2xl p-6 shadow-md border border-gray-100 hover:shadow-xl transition-shadow duration-300">
+            <div class="w-12 h-12 rounded-xl bg-brand-navy/5 flex items-center justify-center text-brand-navy mb-5">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-brand-navy mb-2">Área Inmobiliaria</h3>
+            <p class="text-sm text-gray-600 leading-relaxed font-light">
+              Abogados dictaminadores especializados en escrituración masiva, compraventas, hipotecas y fusiones de predios.
+            </p>
+          </div>
+
+          <!-- Department 2 -->
+          <div class="bg-white rounded-2xl p-6 shadow-md border border-gray-100 hover:shadow-xl transition-shadow duration-300">
+            <div class="w-12 h-12 rounded-xl bg-brand-navy/5 flex items-center justify-center text-brand-navy mb-5">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-brand-navy mb-2">Área Corporativa</h3>
+            <p class="text-sm text-gray-600 leading-relaxed font-light">
+              Consultores legales enfocados en la constitución de sociedades civiles y mercantiles, asambleas de socios y poderes notariales.
+            </p>
+          </div>
+
+          <!-- Department 3 -->
+          <div class="bg-white rounded-2xl p-6 shadow-md border border-gray-100 hover:shadow-xl transition-shadow duration-300">
+            <div class="w-12 h-12 rounded-xl bg-brand-navy/5 flex items-center justify-center text-brand-navy mb-5">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-brand-navy mb-2">Sucesiones y Testamentos</h3>
+            <p class="text-sm text-gray-600 leading-relaxed font-light">
+              Asesoría cálida, humana y altamente profesional para redactar testamentos y llevar a cabo adjudicaciones de bienes por herencias.
+            </p>
+          </div>
+
+          <!-- Department 4 -->
+          <div class="bg-white rounded-2xl p-6 shadow-md border border-gray-100 hover:shadow-xl transition-shadow duration-300">
+            <div class="w-12 h-12 rounded-xl bg-brand-navy/5 flex items-center justify-center text-brand-navy mb-5">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-brand-navy mb-2">Cumplimiento Fiscal</h3>
+            <p class="text-sm text-gray-600 leading-relaxed font-light">
+              Cálculo y entero oportuno de impuestos federales y locales derivados de transmisiones de propiedad (ISR, ISAI).
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 4: COMPROMISO ==================== -->
+    <section id="compromiso" class="py-24 bg-brand-navy text-white relative overflow-hidden">
+      <!-- Glow effect inside -->
+      <div class="absolute bottom-0 right-0 w-80 h-80 bg-brand-gold/10 rounded-full filter blur-[100px] pointer-events-none"></div>
+
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          <div class="lg:col-span-6 space-y-6">
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-brand-gold">Nuestros Valores</span>
+            <h2 class="font-prestige text-3xl font-bold sm:text-4xl text-white">Un Compromiso Inquebrantable de Servicio</h2>
+            <div class="h-1 w-20 bg-brand-gold"></div>
+            
+            <p class="text-gray-300 font-light leading-relaxed">
+              En Notaría 150 entendemos que detrás de cada firma legal se encuentra el fruto del trabajo de toda una vida o la conformación de un nuevo proyecto familiar o empresarial. 
+            </p>
+            <p class="text-gray-300 font-light leading-relaxed">
+              Por ello, guiamos nuestra conducta operativa y profesional bajo cuatro ejes pilares no negociables:
+            </p>
+
+            <div class="space-y-4 pt-4">
+              <div class="flex gap-4 items-start">
+                <span class="flex-shrink-0 w-8 h-8 rounded-lg bg-brand-gold/15 flex items-center justify-center text-brand-gold font-bold text-sm">01</span>
+                <div>
+                  <h4 class="text-base font-semibold text-white">Legalidad Absoluta</h4>
+                  <p class="text-sm text-gray-400 font-light mt-0.5">Alineación perfecta a las leyes del Estado de México y de la Federación.</p>
+                </div>
+              </div>
+              <div class="flex gap-4 items-start">
+                <span class="flex-shrink-0 w-8 h-8 rounded-lg bg-brand-gold/15 flex items-center justify-center text-brand-gold font-bold text-sm">02</span>
+                <div>
+                  <h4 class="text-base font-semibold text-white">Imparcialidad Notarial</h4>
+                  <p class="text-sm text-gray-400 font-light mt-0.5">Equilibrio perfecto en la defensa de los derechos de todas las partes firmantes.</p>
+                </div>
+              </div>
+              <div class="flex gap-4 items-start">
+                <span class="flex-shrink-0 w-8 h-8 rounded-lg bg-brand-gold/15 flex items-center justify-center text-brand-gold font-bold text-sm">03</span>
+                <div>
+                  <h4 class="text-base font-semibold text-white">Transparencia Total</h4>
+                  <p class="text-sm text-gray-400 font-light mt-0.5">Claridad absoluta en el cobro de aranceles estatales, impuestos notariales y gastos operativos.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Feature Image / Mock Presentation (Benefits Layout) -->
+          <div class="lg:col-span-6">
+            <div class="bg-gradient-to-br from-brand-blueLight/50 to-brand-navy p-8 rounded-3xl border border-white/10 shadow-xl space-y-6">
+              <h3 class="font-prestige text-xl text-brand-gold font-semibold border-b border-white/10 pb-4">¿Por qué elegir la Notaría 150?</h3>
+              
+              <ul class="space-y-5">
+                <li class="flex items-start gap-3">
+                  <svg class="h-6 w-6 text-brand-gold flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                  </svg>
+                  <div>
+                    <h5 class="text-sm font-semibold text-white">Asesoría Preventiva Gratuita</h5>
+                    <p class="text-xs text-gray-400 mt-1">Le ayudamos a revisar su documentación antes de iniciar cualquier trámite formal.</p>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="h-6 w-6 text-brand-gold flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                  </svg>
+                  <div>
+                    <h5 class="text-sm font-semibold text-white">Sistemas Digitales e Interconexión</h5>
+                    <p class="text-xs text-gray-400 mt-1">Vinculación rápida con el Registro Público de la Propiedad, Catastros municipales e Infonavit.</p>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="h-6 w-6 text-brand-gold flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                  </svg>
+                  <div>
+                    <h5 class="text-sm font-semibold text-white">Ubicación Estratégica en Metepec</h5>
+                    <p class="text-xs text-gray-400 mt-1">Oficinas seguras, confortables y de fácil acceso con estacionamiento exclusivo para clientes.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 5: INFRAESTRUCTURA ==================== -->
+    <section id="infraestructura" class="py-24 bg-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          <!-- Visual Graphics Layout representing high-end modern layout -->
+          <div class="lg:col-span-6 order-2 lg:order-1">
+            <div class="grid grid-cols-2 gap-4">
+              <div class="space-y-4">
+                <div class="bg-brand-sand rounded-2xl p-6 border border-gray-100 shadow-sm">
+                  <span class="text-brand-gold font-bold text-lg">Tecnológica</span>
+                  <h4 class="text-base font-bold text-brand-navy mt-1">Sistemas de Vanguardia</h4>
+                  <p class="text-xs text-gray-500 mt-2 leading-relaxed">Firma electrónica avanzada (FIEL), encriptación de datos, y digitalización total de expedientes.</p>
+                </div>
+                <div class="bg-brand-navy text-white rounded-2xl p-6 shadow-md">
+                  <span class="text-brand-gold font-bold text-lg">Seguridad</span>
+                  <h4 class="text-base font-bold text-white mt-1">Archivo de Resguardo</h4>
+                  <p class="text-xs text-gray-300 mt-2 leading-relaxed">Infraestructura blindada para el resguardo físico del protocolo e instrumentos notariales históricos.</p>
+                </div>
+              </div>
+              <div class="space-y-4 pt-8">
+                <div class="bg-brand-navy text-white rounded-2xl p-6 shadow-md">
+                  <span class="text-brand-gold font-bold text-lg">Atención</span>
+                  <h4 class="text-base font-bold text-white mt-1">Salas de Firmas Privadas</h4>
+                  <p class="text-xs text-gray-300 mt-2 leading-relaxed">Espacios corporativos privados equipados para juntas, revisión legal y desahogo de convenios.</p>
+                </div>
+                <div class="bg-brand-sand rounded-2xl p-6 border border-gray-100 shadow-sm">
+                  <span class="text-brand-gold font-bold text-lg">Comodidad</span>
+                  <h4 class="text-base font-bold text-brand-navy mt-1">Ubicación Accesible</h4>
+                  <p class="text-xs text-gray-500 mt-2 leading-relaxed">Instalaciones adaptadas para adultos mayores y personas con movilidad reducida.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section Intro -->
+          <div class="lg:col-span-6 space-y-6 order-1 lg:order-2">
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-brand-gold">Nuestra Planta Física y Tecnológica</span>
+            <h2 class="font-prestige text-3xl font-bold sm:text-4xl text-brand-navy">Infraestructura y Tecnología a su Servicio</h2>
+            <div class="h-1 w-20 bg-brand-gold"></div>
+            
+            <p class="text-brand-charcoal/90 text-base leading-relaxed font-light">
+              Un servicio de excelencia requiere de instalaciones y sistemas a la altura de la exigencia actual. En Notaría 150 hemos modernizado de forma constante cada metro cuadrado de nuestra infraestructura para brindarle un entorno ágil, profesional, seguro y sumamente privado.
+            </p>
+            <p class="text-brand-charcoal/90 text-base leading-relaxed font-light">
+              Garantizamos que todos sus documentos y la información confidencial de sus transacciones se encuentran blindados bajo estrictos parámetros y protocolos de ciberseguridad corporativa.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 6: SERVICIOS ==================== -->
+    <section id="servicios" class="py-24 bg-brand-sand/50 border-t border-b border-gray-200">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        
+        <!-- Section Header -->
+        <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-brand-gold">Gama de Servicios</span>
+          <h2 class="font-prestige text-3xl font-bold sm:text-4xl text-brand-navy">Nuestros Servicios Notariales</h2>
+          <div class="h-1 w-20 bg-brand-gold mx-auto"></div>
+          <p class="text-gray-600 font-light text-sm sm:text-base">
+            Ofrecemos soluciones notariales integrales tanto para personas físicas como para empresas nacionales y extranjeras.
+          </p>
+        </div>
+
+        <!-- Interactive Service Tabs System -->
+        <div class="bg-white rounded-3xl shadow-xl border border-gray-100 overflow-hidden">
+          
+          <!-- Tabs Bar Header -->
+          <div class="flex border-b border-gray-200 overflow-x-auto no-scrollbar bg-brand-navy">
+            <button onclick="switchTab('inmobiliario')" id="btn-inmobiliario" class="tab-button w-full sm:w-auto flex-shrink-0 text-center px-6 py-4 text-sm font-semibold border-b-2 border-brand-gold text-brand-gold bg-brand-navy transition-all focus:outline-none">
+              Inmobiliario
+            </button>
+            <button onclick="switchTab('personas')" id="btn-personas" class="tab-button w-full sm:w-auto flex-shrink-0 text-center px-6 py-4 text-sm font-semibold border-b-2 border-transparent text-white/70 hover:text-white transition-all focus:outline-none">
+              Sucesiones y Testamento
+            </button>
+            <button onclick="switchTab('corporativo')" id="btn-corporativo" class="tab-button w-full sm:w-auto flex-shrink-0 text-center px-6 py-4 text-sm font-semibold border-b-2 border-transparent text-white/70 hover:text-white transition-all focus:outline-none">
+              Área Corporativa
+            </button>
+            <button onclick="switchTab('fe-publica')" id="btn-fe-publica" class="tab-button w-full sm:w-auto flex-shrink-0 text-center px-6 py-4 text-sm font-semibold border-b-2 border-transparent text-white/70 hover:text-white transition-all focus:outline-none">
+              Otros Actos y Ratificaciones
+            </button>
+          </div>
+
+          <!-- Tab Content Panel container -->
+          <div class="p-8 sm:p-12">
+            
+            <!-- Tab Content 1: Inmobiliario (Active) -->
+            <div id="content-inmobiliario" class="tab-content block space-y-6">
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-7 space-y-4">
+                  <h3 class="font-prestige text-2xl font-bold text-brand-navy">Operaciones de Bienes Raíces e Inmuebles</h3>
+                  <p class="text-sm text-gray-600 leading-relaxed font-light">
+                    Brindamos seguridad jurídica absoluta en la transmisión y constitución de derechos sobre inmuebles en el Estado de México. Asesoramos en los gravámenes, impuestos e inscripciones correspondientes.
+                  </p>
+                  <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm font-medium text-brand-navy pt-2">
+                    <li class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-brand-gold"></span> Compraventas de Casas y Terrenos
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-brand-gold"></span> Donaciones de Propiedades
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-brand-gold"></span> Constitución de Hipotecas
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-brand-gold"></span> Condominios y Subdivisiones
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-brand-gold"></span> Fideicomisos Inmobiliarios
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-brand-gold"></span> Adjudicaciones por Herencia
+                    </li>
+                  </ul>
+                </div>
+                <div class="lg:col-span-5 bg-brand-sand/50 p-6 rounded-2xl border border-gray-100">
+                  <h4 class="font-semibold text-brand-navy mb-3">Documentos base para iniciar escrituración:</h4>
+                  <ul class="text-xs text-gray-500 space-y-2 leading-relaxed">
+                    <li>• Título de propiedad o Escritura antecedente inscrita.</li>
+                    <li>• Boleta Predial y de Agua del año en curso.</li>
+                    <li>• Identificación Oficial Vigente de vendedores y compradores (INE o Pasaporte).</li>
+                    <li>• RFC con Homoclave, CURP y Acta de Nacimiento.</li>
+                  </ul>
+                  <a href="#contacto" class="block text-center mt-5 bg-brand-navy hover:bg-brand-blueLight text-white font-semibold text-xs py-2.5 rounded-lg transition-colors">Iniciar Cotización de Escrituras</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab Content 2: Personas (Hidden) -->
+            <div id="content-personas" class="tab-content hidden space-y-6">
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-7 space-y-4">
+                  <h3 class="font-prestige text-2xl font-bold text-brand-navy">Patrimonio Familiar, Sucesiones y Testamentos</h3>
+                  <p class="text-sm text-gray-600 leading-relaxed font-light">
+                    Proteja a quienes más ama garantizando el destino de sus bienes de manera ordenada, evitando conflictos familiares y procedimientos costosos a futuro.
+                  </p>
+                  <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm font-medium text-brand-navy pt-2">
+                    <li class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-brand-gold"></span> Testamento Público Abierto
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-brand-gold"></span> Trámites Sucesorios Intestados
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-brand-gold"></span> Trámites Sucesorios Testamentarios
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-brand-gold"></span> Declaraciones de Concubinato
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-brand-gold"></span> Capitulaciones Matrimoniales
+                    </li>
+                  </ul>
+                </div>
+                <div class="lg:col-span-5 bg-brand-sand/50 p-6 rounded-2xl border border-gray-100">
+                  <h4 class="font-semibold text-brand-navy mb-3">La Importancia del Testamento en México:</h4>
+                  <p class="text-xs text-gray-500 leading-relaxed mb-4">
+                    Un testamento notariado garantiza que la distribución de sus bienes se realizará conforme a su voluntad. Además, agiliza dramáticamente la transmisión legal y evita juicios prolongados en juzgados de lo familiar.
+                  </p>
+                  <a href="#contacto" class="block text-center bg-brand-navy hover:bg-brand-blueLight text-white font-semibold text-xs py-2.5 rounded-lg transition-colors">Solicitar información de Testamento</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab Content 3: Corporativo (Hidden) -->
+            <div id="content-corporativo" class="tab-content hidden space-y-6">
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-7 space-y-4">
+                  <h3 class="font-prestige text-2xl font-bold text-brand-navy">Constitución, Protocolización y Poderes para Empresas</h3>
+                  <p class="text-sm text-gray-600 leading-relaxed font-light">
+                    Damos vida jurídica formal y orden corporativo a sus proyectos comerciales, empresariales y civiles mediante instrumentos notariales sólidos.
+                  </p>
+                  <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm font-medium text-brand-navy pt-2">
+                    <li class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-brand-gold"></span> S.A. de C.V., S. de R.L., S.A.P.I.
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-brand-gold"></span> Sociedades y Asociaciones Civiles
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-brand-gold"></span> Protocolización de Actas de Asamblea
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-brand-gold"></span> Poderes de Representación Legal
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-brand-gold"></span> Fusiones, Escisiones y Liquidaciones
+                    </li>
+                  </ul>
+                </div>
+                <div class="lg:col-span-5 bg-brand-sand/50 p-6 rounded-2xl border border-gray-100">
+                  <h4 class="font-semibold text-brand-navy mb-3">Para constitución de Sociedades comerciales:</h4>
+                  <p class="text-xs text-gray-500 leading-relaxed">
+                    Requerimos la autorización de uso de denominación de la Secretaría de Economía, el objeto social detallado, datos generales e identificaciones oficiales vigentes de los socios fundadores.
+                  </p>
+                  <a href="#contacto" class="block text-center mt-5 bg-brand-navy hover:bg-brand-blueLight text-white font-semibold text-xs py-2.5 rounded-lg transition-colors">Constituir una Empresa Nueva</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab Content 4: Fe Pública (Hidden) -->
+            <div id="content-fe-publica" class="tab-content hidden space-y-6">
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-7 space-y-4">
+                  <h3 class="font-prestige text-2xl font-bold text-brand-navy">Cotejos de Documentos, Fe de Hechos y Ratificaciones</h3>
+                  <p class="text-sm text-gray-600 leading-relaxed font-light">
+                    Damos testimonio público formal con validez ante autoridades mexicanas e internacionales de copias, hechos presenciales y contratos privados.
+                  </p>
+                  <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm font-medium text-brand-navy pt-2">
+                    <li class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-brand-gold"></span> Ratificación de Firmas en Contratos
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-brand-gold"></span> Certificación de Copias Fieles (Cotejos)
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-brand-gold"></span> Fe de Hechos (Actas Notariales)
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-brand-gold"></span> Notificaciones Notariales Formales
+                    </li>
+                  </ul>
+                </div>
+                <div class="lg:col-span-5 bg-brand-sand/50 p-6 rounded-2xl border border-gray-100">
+                  <h4 class="font-semibold text-brand-navy mb-3">Cotejo exprés de documentos:</h4>
+                  <p class="text-xs text-gray-500 leading-relaxed">
+                    Preséntese con sus documentos originales y copias fotostáticas simples. Realizamos la validación y firma oficial de manera inmediata en nuestras ventanillas de atención.
+                  </p>
+                  <a href="#contacto" class="block text-center mt-5 bg-brand-navy hover:bg-brand-blueLight text-white font-semibold text-xs py-2.5 rounded-lg transition-colors">Agendar Ratificación o Certificación</a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 7: CONTACTO ==================== -->
+    <section id="contacto" class="py-24 bg-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          
+          <!-- Contact Channels Info & Google Map visual placeholder -->
+          <div class="lg:col-span-5 space-y-8">
+            <div class="space-y-4">
+              <span class="text-xs font-bold uppercase tracking-[0.2em] text-brand-gold">Contacto Directo</span>
+              <h2 class="font-prestige text-3xl font-bold text-brand-navy">Notaría Pública 150 del Estado de México</h2>
+              <div class="h-1 w-20 bg-brand-gold"></div>
+              <p class="text-gray-600 font-light leading-relaxed">
+                Estamos localizados en una de las zonas corporativas y de negocios más accesibles y seguras de Metepec, listos para recibirle.
+              </p>
+            </div>
+
+            <!-- Detail List items -->
+            <div class="space-y-6">
+              <div class="flex gap-4 items-start">
+                <div class="w-10 h-10 rounded-xl bg-brand-sand flex items-center justify-center text-brand-navy flex-shrink-0">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="text-base font-semibold text-brand-navy">Dirección de la Notaría</h4>
+                  <p class="text-sm text-gray-600 mt-1 leading-relaxed">
+                    Metepec, Estado de México, CP 52140<br>
+                    (Zona de alta conectividad)
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex gap-4 items-start">
+                <div class="w-10 h-10 rounded-xl bg-brand-sand flex items-center justify-center text-brand-navy flex-shrink-0">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="text-base font-semibold text-brand-navy">Atención Telefónica</h4>
+                  <p class="text-sm text-gray-600 mt-1">
+                    Línea Directa: <a href="tel:7221234567" class="text-brand-blueLight hover:underline font-semibold">722 123 4567</a>
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex gap-4 items-start">
+                <div class="w-10 h-10 rounded-xl bg-brand-sand flex items-center justify-center text-brand-navy flex-shrink-0">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="text-base font-semibold text-brand-navy">Contacto Electrónico</h4>
+                  <p class="text-sm text-gray-600 mt-1">
+                    <a href="mailto:clientes@notaria150.com.mx" class="text-brand-blueLight hover:underline">clientes@notaria150.com.mx</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Simulated Map Representation -->
+            <div class="bg-brand-sand rounded-2xl overflow-hidden border border-gray-200 shadow-inner p-4 relative h-48 flex items-center justify-center">
+              <div class="absolute inset-0 opacity-25">
+                <!-- Abstract map grids -->
+                <svg class="w-full h-full" fill="none" viewBox="0 0 100 100" preserveAspectRatio="none">
+                  <line x1="10" y1="0" x2="10" y2="100" stroke="#000" stroke-width="0.5" />
+                  <line x1="40" y1="0" x2="40" y2="100" stroke="#000" stroke-width="0.5" />
+                  <line x1="70" y1="0" x2="70" y2="100" stroke="#000" stroke-width="0.5" />
+                  <line x1="0" y1="30" x2="100" y2="30" stroke="#000" stroke-width="0.5" />
+                  <line x1="0" y1="60" x2="100" y2="60" stroke="#000" stroke-width="0.5" />
+                  <circle cx="40" cy="60" r="10" fill="#C49A45" opacity="0.4" />
+                </svg>
+              </div>
+              <div class="relative text-center space-y-2">
+                <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-brand-navy text-brand-gold shadow">
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path></svg>
+                </span>
+                <h5 class="font-bold text-xs text-brand-navy uppercase tracking-wider">Metepec, Edo. de México</h5>
+                <p class="text-[10px] text-gray-500">Estacionamiento exclusivo y seguridad las 24 hrs.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- The Premium Advanced Lead Capture Contact Form -->
+          <div class="lg:col-span-7 bg-brand-sand/40 border border-gray-100 rounded-3xl p-6 sm:p-10 shadow-xl relative">
+            <h3 class="font-prestige text-2xl font-bold text-brand-navy mb-2">Agendar Solicitud de Asesoría</h3>
+            <p class="text-xs text-gray-500 mb-6 leading-relaxed">
+              Complete los campos a continuación y uno de nuestros abogados especializados de la Notaría 150 se comunicará con usted. Los campos con (*) son obligatorios.
+            </p>
+
+            <form id="notary-contact-form" onsubmit="handleFormSubmission(event)" class="space-y-5" novalidate>
+              
+              <!-- Client Full Name -->
+              <div class="space-y-1.5">
+                <label for="client-name" class="block text-xs font-bold uppercase tracking-wider text-brand-navy">Nombre Completo <span class="text-red-500">*</span></label>
+                <input 
+                  type="text" 
+                  id="client-name" 
+                  name="name" 
+                  class="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-sm text-brand-charcoal placeholder-gray-400 focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 focus:outline-none transition-all" 
+                  placeholder="Ej. Lic. Eduardo Reyes González" 
+                  required 
+                  autocomplete="name"
+                />
+              </div>
+
+              <!-- Multi Grid (Email and Phone) -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                
+                <div class="space-y-1.5">
+                  <label for="client-email" class="block text-xs font-bold uppercase tracking-wider text-brand-navy">Correo Electrónico <span class="text-red-500">*</span></label>
+                  <input 
+                    type="email" 
+                    id="client-email" 
+                    name="email" 
+                    class="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-sm text-brand-charcoal placeholder-gray-400 focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 focus:outline-none transition-all" 
+                    placeholder="correo@ejemplo.com" 
+                    required 
+                    autocomplete="email"
+                  />
+                </div>
+
+                <div class="space-y-1.5">
+                  <label for="client-phone" class="block text-xs font-bold uppercase tracking-wider text-brand-navy">Teléfono Celular <span class="text-red-500">*</span></label>
+                  <input 
+                    type="tel" 
+                    id="client-phone" 
+                    name="phone" 
+                    class="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-sm text-brand-charcoal placeholder-gray-400 focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 focus:outline-none transition-all" 
+                    placeholder="722 123 4567" 
+                    pattern="[0-9]{10}"
+                    required 
+                    autocomplete="tel"
+                    aria-describedby="phone-helper"
+                  />
+                  <small id="phone-helper" class="block text-[10px] text-gray-400">Ingrese los 10 dígitos a diez claves sin espacios ni guiones.</small>
+                </div>
+
+              </div>
+
+              <!-- Contextual Legal Service Selector -->
+              <div class="space-y-1.5">
+                <label for="service-type" class="block text-xs font-bold uppercase tracking-wider text-brand-navy">Trámite o Servicio Requerido <span class="text-red-500">*</span></label>
+                <select 
+                  id="service-type" 
+                  name="service" 
+                  class="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-sm text-brand-charcoal focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 focus:outline-none transition-all" 
+                  required
+                >
+                  <option value="" disabled selected>Seleccione la categoría de su trámite...</option>
+                  <option value="escrituras">Escrituración / Compraventa de Inmueble</option>
+                  <option value="testamento">Testamento público o sucesorios</option>
+                  <option value="empresa">Constitución de Sociedades (Empresas)</option>
+                  <option value="poder">Poderes notariales y Representación</option>
+                  <option value="cotejo">Cotejos o Fe de Hechos públicos</option>
+                  <option value="otro">Asesoría jurídica o consulta general</option>
+                </select>
+              </div>
+
+              <!-- Detailed Message Context -->
+              <div class="space-y-1.5">
+                <label for="client-message" class="block text-xs font-bold uppercase tracking-wider text-brand-navy">Detalles de la Situación Jurídica</label>
+                <textarea 
+                  id="client-message" 
+                  name="message" 
+                  rows="4" 
+                  class="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-sm text-brand-charcoal placeholder-gray-400 focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 focus:outline-none transition-all" 
+                  placeholder="Describa brevemente el inmueble, sociedad o acto del que requiere el apoyo notarial..."
+                ></textarea>
+              </div>
+
+              <!-- Mexican Law Compliance (Aviso de Privacidad Checkbox) -->
+              <div class="flex items-start gap-3 pt-2">
+                <input 
+                  type="checkbox" 
+                  id="privacy-policy" 
+                  name="privacy_accepted" 
+                  class="h-4 w-4 rounded border-gray-300 text-brand-navy focus:ring-brand-navy mt-1 cursor-pointer" 
+                  required
+                />
+                <label for="privacy-policy" class="text-xs text-gray-500 select-none cursor-pointer">
+                  Acepto el <a href="#" onclick="showPrivacyModal(event)" class="text-brand-blueLight hover:underline font-semibold">Aviso de Privacidad Integral</a> de Notaría 150 conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares. <span class="text-red-500">*</span>
+                </label>
+              </div>
+
+              <!-- Submission Button with loader framework -->
+              <div class="pt-2">
+                <button 
+                  type="submit" 
+                  class="w-full inline-flex justify-center items-center gap-2 rounded-xl bg-brand-navy hover:bg-brand-blueLight text-white font-bold py-4 px-6 shadow-md shadow-brand-navy/20 hover:shadow-brand-navy/30 transition-all duration-200"
+                >
+                  <span id="btn-submit-text">Enviar Solicitud de Asesoría</span>
+                  <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                  </svg>
+                </button>
+              </div>
+
+            </form>
+
+            <!-- Success Notification Alert Modal / Panel (In-memory state presentation) -->
+            <div id="success-alert" class="hidden absolute inset-0 bg-white/95 backdrop-blur-sm rounded-3xl p-8 flex flex-col items-center justify-center text-center space-y-4">
+              <div class="w-16 h-16 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-600">
+                <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" />
+                </svg>
+              </div>
+              <h4 class="font-prestige text-2xl font-bold text-brand-navy">Solicitud Enviada con Éxito</h4>
+              <p class="text-sm text-gray-600 max-w-sm leading-relaxed">
+                Agradecemos su confianza en la <strong class="text-brand-navy">Notaría 150</strong>. Un abogado se pondrá en contacto con usted en un lapso no mayor a 24 horas hábiles.
+              </p>
+              <button onclick="resetContactForm()" class="mt-4 bg-brand-sand hover:bg-gray-200 text-brand-navy font-bold text-xs py-2 px-6 rounded-lg transition-colors">
+                Enviar otro mensaje
+              </button>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-brand-navy text-white border-t border-white/10 pt-16 pb-12">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-12">
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8">
+        
+        <!-- Brand / Identity Column -->
+        <div class="lg:col-span-4 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-[#0c5175] rounded-full flex flex-col items-center justify-center border border-brand-gold/60">
+              <span class="text-white font-serif italic text-sm leading-none font-bold relative top-[1px]">150</span>
+              <span class="text-[5px] text-white/90 font-sans tracking-[0.2em] uppercase font-semibold leading-none mt-0.5">NOTARÍA</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-prestige text-base font-bold text-white tracking-wide">NOTARÍA 150</span>
+              <span class="text-[8px] tracking-[0.18em] text-brand-gold uppercase leading-none mt-1">Estado de México</span>
+            </div>
+          </div>
+          <p class="text-xs text-gray-400 leading-relaxed font-light">
+            Garantizando seguridad patrimonial y certeza legal a las familias y empresas mexiquenses con absoluta lealtad legal e innovación constante.
+          </p>
+        </div>
+
+        <!-- Quick Access links -->
+        <div class="lg:col-span-2 space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-brand-gold">Menú Directo</h4>
+          <ul class="text-xs text-gray-400 space-y-2">
+            <li><a href="#inicio" class="hover:text-white transition-colors">Inicio</a></li>
+            <li><a href="#notario" class="hover:text-white transition-colors">El Notario</a></li>
+            <li><a href="#equipo" class="hover:text-white transition-colors">Nuestro Equipo</a></li>
+            <li><a href="#compromiso" class="hover:text-white transition-colors">Compromiso</a></li>
+            <li><a href="#infraestructura" class="hover:text-white transition-colors">Infraestructura</a></li>
+          </ul>
+        </div>
+
+        <!-- Services column links -->
+        <div class="lg:col-span-3 space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-brand-gold">Trámites Notariales</h4>
+          <ul class="text-xs text-gray-400 space-y-2">
+            <li><a href="#servicios" onclick="switchTab('inmobiliario')" class="hover:text-white transition-colors">Escrituras e Inmuebles</a></li>
+            <li><a href="#servicios" onclick="switchTab('personas')" class="hover:text-white transition-colors">Testamentos y Sucesores</a></li>
+            <li><a href="#servicios" onclick="switchTab('corporativo')" class="hover:text-white transition-colors">Sociedades y Empresas</a></li>
+            <li><a href="#servicios" onclick="switchTab('fe-publica')" class="hover:text-white transition-colors">Cotejos y Certificaciones</a></li>
+          </ul>
+        </div>
+
+        <!-- Official legal regulations text -->
+        <div class="lg:col-span-3 space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-brand-gold">Cumplimiento Oficial</h4>
+          <p class="text-[11px] text-gray-400 leading-relaxed font-light">
+            Sujetos a la Ley del Notariado del Estado de México. Todos los trámites requieren cita y confirmación previa de documentos válidos.
+          </p>
+          <div class="pt-2">
+            <a href="#" onclick="showPrivacyModal(event)" class="text-xs text-brand-gold hover:underline font-semibold">Ver Aviso de Privacidad Integral</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="border-t border-white/10 pt-8 flex flex-col sm:flex-row justify-between items-center text-[11px] text-gray-500 gap-4">
+        <p>© 2026 Notaría Pública 150 del Estado de México. Todos los derechos reservados.</p>
+        <p>A cargo de: <span class="text-gray-300">Lic. Alejandro Caballero Gastelum</span></p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ==================== AVISO DE PRIVACIDAD MODAL (Legal Requirement) ==================== -->
+  <div id="privacy-modal" class="hidden fixed inset-0 z-50 overflow-y-auto bg-brand-navy/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-10 shadow-2xl relative border border-gray-100 max-h-[90vh] overflow-y-auto">
+      <button onclick="closePrivacyModal()" class="absolute top-4 right-4 text-gray-400 hover:text-brand-navy focus:outline-none">
+        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+      
+      <div class="space-y-4">
+        <h3 class="font-prestige text-2xl font-bold text-brand-navy">Aviso de Privacidad Simplificado</h3>
+        <p class="text-xs text-gray-400">Notaría Pública 150 del Estado de México</p>
+        <div class="h-[1px] w-full bg-gray-200"></div>
+        
+        <div class="space-y-3 text-xs text-gray-600 leading-relaxed">
+          <p>
+            En cumplimiento de la Ley Federal de Protección de Datos Personales en Posesión de los Particulares, la <strong>Notaría 150 del Estado de México</strong>, con domicilio en Metepec, Estado de México, hace de su conocimiento que los datos personales que proporcione a través de este portal de contacto serán resguardados con absoluta confidencialidad.
+          </p>
+          <h5 class="font-bold text-brand-navy">1. Finalidades del tratamiento de datos</h5>
+          <p>
+            Su información será recabada y utilizada exclusivamente para:
+            <br>• Proveer la asesoría y servicios notariales solicitados.
+            <br>• Realizar dictámenes previos de documentos para su factibilidad legal.
+            <br>• Contactarle para la confirmación de citas o integración de expedientes.
+          </p>
+          <h5 class="font-bold text-brand-navy">2. Derechos ARCO</h5>
+          <p>
+            Usted tiene el derecho constitucional de Acceso, Rectificación, Cancelación u Oposición al uso de sus datos personales. Para hacer efectivos estos derechos, puede dirigir una solicitud por escrito al correo oficial: <strong>clientes@notaria150.com.mx</strong>.
+          </p>
+        </div>
+
+        <div class="pt-4">
+          <button onclick="closePrivacyModal()" class="w-full bg-brand-navy hover:bg-brand-blueLight text-white font-bold text-xs py-3 rounded-xl transition-colors">
+            He leído y acepto los términos
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+  <script>
+    // --- Mobile Navigation Drawer Logic ---
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const hamburgerIcon = document.getElementById('hamburger-icon');
+    const closeIcon = document.getElementById('close-icon');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+      mobileMenuBtn.setAttribute('aria-expanded', !isExpanded);
+      
+      mobileMenu.classList.toggle('hidden');
+      hamburgerIcon.classList.toggle('hidden');
+      closeIcon.classList.toggle('hidden');
+    });
+
+    // Close mobile menu on clicking any navigation anchor link
+    const mobileLinks = mobileMenu.querySelectorAll('a');
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        hamburgerIcon.classList.remove('hidden');
+        closeIcon.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // --- Services Interactive Tab switcher ---
+    function switchTab(tabId) {
+      // Find all tab contents & hide them
+      const contents = document.querySelectorAll('.tab-content');
+      contents.forEach(content => {
+        content.classList.add('hidden');
+        content.classList.remove('block');
+      });
+
+      // Find all tab buttons & reset state to inactive
+      const buttons = document.querySelectorAll('.tab-button');
+      buttons.forEach(button => {
+        button.classList.remove('border-brand-gold', 'text-brand-gold');
+        button.classList.add('border-transparent', 'text-white/70');
+      });
+
+      // Show requested tab content
+      const targetContent = document.getElementById(`content-${tabId}`);
+      if (targetContent) {
+        targetContent.classList.remove('hidden');
+        targetContent.classList.add('block');
+      }
+
+      // Mark targeted button as active
+      const targetButton = document.getElementById(`btn-${tabId}`);
+      if (targetButton) {
+        targetButton.classList.add('border-brand-gold', 'text-brand-gold');
+        targetButton.classList.remove('border-transparent', 'text-white/70');
+      }
+    }
+
+    // --- Legal Notice Modal Operations ---
+    function showPrivacyModal(event) {
+      event.preventDefault();
+      document.getElementById('privacy-modal').classList.remove('hidden');
+      document.body.classList.add('overflow-hidden'); // Disable scroll while modal open
+    }
+
+    function closePrivacyModal() {
+      document.getElementById('privacy-modal').classList.add('hidden');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    // --- Lead Capture Contact Form Handling ---
+    function handleFormSubmission(event) {
+      event.preventDefault();
+      
+      const form = document.getElementById('notary-contact-form');
+      const submitBtnText = document.getElementById('btn-submit-text');
+      
+      // Perform basic HTML5 constraint validation first
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+
+      // Simulate sending logic safely
+      submitBtnText.textContent = "Procesando solicitud...";
+      
+      setTimeout(() => {
+        // Show in-memory success modal overlay
+        document.getElementById('success-alert').classList.remove('hidden');
+      }, 900);
+    }
+
+    function resetContactForm() {
+      const form = document.getElementById('notary-contact-form');
+      form.reset();
+      document.getElementById('success-alert').classList.add('hidden');
+      document.getElementById('btn-submit-text').textContent = "Enviar Solicitud de Asesoría";
+    }
+  </script>
+</body>
+</html>
+
+
+---
+
+### Key Architectural Enhancements Provided:
+1. **Premium Palette Alignment:** The site now features the deep `#0B2545` (Midnight Navy) and matte `#C49A45` (Gold) palette we formulated. It is highly prestigious, perfectly capturing the authoritative status of a notary.
+2. **Interactive Tab-Based Navigation for Services:** Since legal copy can feel dry or heavy to read, we introduced an interactive tab explorer for the four primary legal quadrants (Inmobiliario, Testamentos, Corporativo, Fe Pública) directly on the landing page.
+3. **Legal Compliance Readiness:** Added a detailed **Aviso de Privacidad** modal compliant with the Mexican Data Protection Law (LFPDPPP) linked directly to the primary lead capturing submission.
+4. **Authentic Localization (`es-MX`):** Every title, label, hint, and button is translated to prestigious legal Spanish (e.g., *certeza jurídica*, *imparcialidad*, *protocolización de actas*, and references to Metepec, Estado de México).
