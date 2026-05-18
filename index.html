@@ -258,17 +258,16 @@
           <div class="lg:col-span-5 flex justify-center">
             <div class="relative max-w-sm w-full p-8 rounded-3xl border border-white/10 shadow-2xl overflow-hidden min-h-[460px] flex flex-col justify-center">
               
-              <!-- Background Image layer with subtle blur and scale to prevent bleeding edges -->
+              <!-- Background Image layer with subtle hover scale to prevent bleeding edges -->
               <div 
-                class="absolute inset-0 bg-cover bg-center filter blur-[2px] scale-110 transition-transform duration-500" 
+                class="absolute inset-0 bg-cover bg-center transition-transform duration-500 hover:scale-105" 
                 style="background-image: url('https://i.ibb.co/1G9mjG69/abogado.jpg');"
                 role="img"
                 aria-label="Fondo sutil de oficina legal y abogado firmando documentos"
               ></div>
 
-              <!-- Contrast Overlay Mask to guarantee AAA WCAG Text Contrast -->
-              <div class="absolute inset-0 bg-brand-navy/85 mix-blend-multiply"></div>
-              <div class="absolute inset-0 bg-gradient-to-b from-brand-navy/60 via-brand-navy/85 to-brand-navy/95"></div>
+              <!-- Sophisticated neutral dark overlay gradient to guarantee accessibility contrast without blue wash -->
+              <div class="absolute inset-0 bg-gradient-to-b from-black/25 via-black/45 to-black/75"></div>
 
               <!-- Golden Corner Frame Ornaments -->
               <div class="absolute top-4 left-4 w-4 h-4 border-t-2 border-l-2 border-brand-gold/50 z-10"></div>
@@ -276,28 +275,30 @@
               <div class="absolute bottom-4 left-4 w-4 h-4 border-b-2 border-l-2 border-brand-gold/50 z-10"></div>
               <div class="absolute bottom-4 right-4 w-4 h-4 border-b-2 border-r-2 border-brand-gold/50 z-10"></div>
               
-              <!-- Content Wrapper forced on top of layers -->
-              <div class="relative z-10 text-center py-10 px-2">
-                <div class="mx-auto w-24 h-24 rounded-full bg-brand-gold/15 flex items-center justify-center border-2 border-brand-gold/40 mb-6 shadow-lg backdrop-blur-sm">
-                  <!-- Custom Seal SVG -->
-                  <svg class="h-12 w-12 text-brand-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 11c0 3.517-1.009 6.799-2.753 9.571m-3.44-2.04l.054-.09A13.916 13.916 0 009 11.571V9m.002-2a3 3 0 116 0v2.571c0 .833.087 1.645.253 2.429M12 11c.465 0 .902-.136 1.272-.37M12 11V3.07" />
-                  </svg>
-                </div>
-                <h3 class="font-prestige text-2xl text-white font-semibold tracking-wide drop-shadow-md">Oficialía de la Fe Pública</h3>
-                <p class="text-xs text-brand-gold uppercase tracking-[0.2em] font-bold mt-2 drop-shadow">Garantía Constitucional</p>
-                <div class="mt-8 space-y-4 px-4 text-left max-w-[280px] mx-auto">
-                  <div class="flex items-center gap-3 text-sm text-gray-200">
-                    <svg class="h-5 w-5 text-brand-gold flex-shrink-0 filter drop-shadow" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12l2 2 4-4" /></svg>
-                    <span class="font-medium drop-shadow-sm">Seguridad ante todo</span>
+              <!-- Content Wrapper with high-contrast text shadow & glass backplate -->
+              <div class="relative z-10 text-center py-6 px-2">
+                <div class="bg-brand-navy/70 backdrop-blur-md rounded-2xl p-6 border border-white/10 shadow-lg">
+                  <div class="mx-auto w-20 h-20 rounded-full bg-brand-gold/20 flex items-center justify-center border-2 border-brand-gold/50 mb-4 shadow-inner">
+                    <!-- Custom Seal SVG -->
+                    <svg class="h-10 w-10 text-brand-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 11c0 3.517-1.009 6.799-2.753 9.571m-3.44-2.04l.054-.09A13.916 13.916 0 009 11.571V9m.002-2a3 3 0 116 0v2.571c0 .833.087 1.645.253 2.429M12 11c.465 0 .902-.136 1.272-.37M12 11V3.07" />
+                    </svg>
                   </div>
-                  <div class="flex items-center gap-3 text-sm text-gray-200">
-                    <svg class="h-5 w-5 text-brand-gold flex-shrink-0 filter drop-shadow" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12l2 2 4-4" /></svg>
-                    <span class="font-medium drop-shadow-sm">Rapidez en trámites</span>
-                  </div>
-                  <div class="flex items-center gap-3 text-sm text-gray-200">
-                    <svg class="h-5 w-5 text-brand-gold flex-shrink-0 filter drop-shadow" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12l2 2 4-4" /></svg>
-                    <span class="font-medium drop-shadow-sm">Asesoría personalizada</span>
+                  <h3 class="font-prestige text-xl text-white font-semibold tracking-wide drop-shadow-md">Oficialía de la Fe Pública</h3>
+                  <p class="text-xs text-brand-gold uppercase tracking-[0.2em] font-bold mt-1.5 drop-shadow">Garantía Constitucional</p>
+                  <div class="mt-6 space-y-3 text-left max-w-[240px] mx-auto">
+                    <div class="flex items-center gap-3 text-xs text-gray-200">
+                      <svg class="h-4.5 w-4.5 text-brand-gold flex-shrink-0 filter drop-shadow" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12l2 2 4-4" /></svg>
+                      <span class="font-medium drop-shadow-sm">Seguridad ante todo</span>
+                    </div>
+                    <div class="flex items-center gap-3 text-xs text-gray-200">
+                      <svg class="h-4.5 w-4.5 text-brand-gold flex-shrink-0 filter drop-shadow" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12l2 2 4-4" /></svg>
+                      <span class="font-medium drop-shadow-sm">Rapidez en trámites</span>
+                    </div>
+                    <div class="flex items-center gap-3 text-xs text-gray-200">
+                      <svg class="h-4.5 w-4.5 text-brand-gold flex-shrink-0 filter drop-shadow" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12l2 2 4-4" /></svg>
+                      <span class="font-medium drop-shadow-sm">Asesoría personalizada</span>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -322,14 +323,13 @@
               
               <!-- Main Card representing the portrait frame -->
               <div class="relative bg-brand-navy rounded-2xl border-2 border-brand-gold overflow-hidden p-8 shadow-xl max-w-sm w-full text-center">
-                <!-- Decorative Gold Stamp Frame with Real Notary Photo -->
-                <div class="mx-auto w-48 h-48 rounded-full border-4 border-brand-gold bg-brand-sand overflow-hidden flex items-center justify-center mb-6 shadow-md">
-                  <img 
-                    src="https://i.ibb.co/h1djN9T5/alejandro.png" 
-                    alt="Lic. Alejandro Caballero Gastelum - Notario Titular" 
-                    class="w-full h-full object-cover object-center"
-                    onerror="this.onerror=null; this.src='https://via.placeholder.com/192/0B2545/C49A45?text=ACB';"
-                  />
+                <!-- Decorative Gold Stamp Frame with Elegant Avatar Placeholder -->
+                <div class="mx-auto w-48 h-48 rounded-full border-4 border-brand-gold bg-brand-sand overflow-hidden flex items-center justify-center mb-6 shadow-md relative">
+                  <!-- Sophisticated vector placeholder representation of a Notary / Lawyer -->
+                  <svg class="w-24 h-24 text-brand-navy/30" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.67-5.33-4-8-4z" />
+                  </svg>
+                  <div class="absolute inset-0 bg-gradient-to-t from-brand-navy/10 to-transparent"></div>
                 </div>
                 <h4 class="font-prestige text-xl text-white font-bold">Lic. Alejandro Caballero Gastelum</h4>
                 <p class="text-xs text-brand-gold uppercase tracking-widest font-semibold mt-1">Notario Titular</p>
@@ -711,19 +711,19 @@
                     Damos vida jurídica formal y orden corporativo a sus proyectos comerciales, empresariales y civiles mediante instrumentos notariales sólidos.
                   </p>
                   <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm font-medium text-brand-navy pt-2">
-                    <li class="flex items-center gap-2">
+                    <li class="flex items-center gap-3">
                       <span class="w-2 h-2 rounded-full bg-brand-gold"></span> S.A. de C.V., S. de R.L., S.A.P.I.
                     </li>
-                    <li class="flex items-center gap-2">
+                    <li class="flex items-center gap-3">
                       <span class="w-2 h-2 rounded-full bg-brand-gold"></span> Sociedades y Asociaciones Civiles
                     </li>
-                    <li class="flex items-center gap-2">
+                    <li class="flex items-center gap-3">
                       <span class="w-2 h-2 rounded-full bg-brand-gold"></span> Protocolización de Actas de Asamblea
                     </li>
-                    <li class="flex items-center gap-2">
+                    <li class="flex items-center gap-3">
                       <span class="w-2 h-2 rounded-full bg-brand-gold"></span> Poderes de Representación Legal
                     </li>
-                    <li class="flex items-center gap-2">
+                    <li class="flex items-center gap-3">
                       <span class="w-2 h-2 rounded-full bg-brand-gold"></span> Fusiones, Escisiones y Liquidaciones
                     </li>
                   </ul>
@@ -1009,6 +1009,7 @@
               <p class="text-sm text-gray-600 max-w-sm leading-relaxed">
                 Agradecemos su confianza en la <strong class="text-brand-navy">Notaría 150</strong>. Un abogado se pondrá en contacto con usted en un lapso no mayor a 24 horas hábiles.
               </p>
+              <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/>
               <button onclick="resetContactForm()" class="mt-4 bg-brand-sand hover:bg-gray-200 text-brand-navy font-bold text-xs py-2 px-6 rounded-lg transition-colors">
                 Enviar otro mensaje
               </button>
@@ -1085,7 +1086,7 @@
           <ul class="text-xs text-gray-400 space-y-2">
             <li><a href="#inicio" class="hover:text-white transition-colors">Inicio</a></li>
             <li><a href="#notario" class="hover:text-white transition-colors">El Notario</a></li>
-            <li><a href="#equipo" class="hover:text-white transition-colors">Nuestro Equipo</a></li>
+            <li><a href="#equipo" class="hover:text-white transition-colors">Our Team</a></li>
             <li><a href="#compromiso" class="hover:text-white transition-colors">Compromiso</a></li>
             <li><a href="#infraestructura" class="hover:text-white transition-colors">Infraestructura</a></li>
           </ul>
